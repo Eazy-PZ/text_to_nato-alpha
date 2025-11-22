@@ -1,6 +1,6 @@
 import pandas as pd
 
-nato_alpha = pd.read_csv('day 26/NATO-alphabet-start/nato_phonetic_alphabet.csv')
+nato_alpha = pd.read_csv('nato_phonetic_alphabet.csv')
 
 word = input('Enter a word: ').upper()
 
